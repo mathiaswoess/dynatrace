@@ -41,13 +41,18 @@ git commit -m "updates $(date +%Y%m%d)" || exit 1
 
 branch_name="updates-$(date +%Y%m%d)"
 log "Creating branch ${yellow}$branch_name${nc}..."
-git branch "$branch_name" || exit 1
+git branch -f "$branch_name" || exit 1
 
 log "Pushing ${yellow}$branch_name${nc}..."
-git push -u origin "$branch_name" || exit 1
+git push --force-with-lease -u origin "$branch_name" || exit 1
 
-log 'Creating Pull Request...'
-GH_TOKEN=$(gh auth token -u mathiaswoess) gh pr create --fill --head "$branch_name" || exit 1
+export GH_TOKEN=$(gh auth token -u mathiaswoess)
+if gh pr view "$branch_name" &>/dev/null; then
+	log "PR for ${yellow}$branch_name${nc} already exists."
+else
+	log 'Creating Pull Request...'
+	gh pr create --fill --head "$branch_name" || exit 1
+fi
 
 git branch -d "$branch_name"
 

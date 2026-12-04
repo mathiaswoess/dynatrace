@@ -1,12 +1,14 @@
 ## Todo:
-- Benchmark RTR serde
 - Check runbooks and TSG
 - Measure 2nd gen cluster effect
-- Can example rca be replaced once rca merged
 - Knowlege sharing? SLO observability?
 - Comet Factory
 - How is jmh doing Wille?
 - ZOS? :D
+- Update docs for attributes
+- Move kafka section up in dashboard
+- lib tagging commit mismatch - wille
+- Do load testing with cloud loadbalancer attributes
 -
 -
 - dry-run on prod1 as soon as rolled out
