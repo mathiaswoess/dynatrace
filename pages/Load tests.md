@@ -121,4 +121,10 @@ collapsed:: true
 	  collapsed:: true
 		- rtr m6i.2xlarge: ast365x50, dbs300x50
 		- `activeTenantGroups=astroshopGroup,databasesGroup astroshopGroup.topologyReplicas=365 databasesGroup.topologyReplicas=300`
--
+	- ~~mawo-loadtest-14829 (RTR, baseline load - 3-indexer, which is 1 pod, died hopelessly)~~
+	- mawo-loadtest-14845 (RTR, baseline - 9 indexer, not able to handle it anymore)
+		- rtr: ast365x50, dbs300x50
+		- Parent 7.05M, Child 7.04M, Rti 3.03M, ~1M **dropped** child/parent spans
+	- mawo-loadtest-14861 (RTR, baseline, 9idx, RTR metric off, FF reset branch)
+		- rtr: ast365x50, dbs300x50
+		-
