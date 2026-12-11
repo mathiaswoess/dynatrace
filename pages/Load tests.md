@@ -63,7 +63,6 @@ collapsed:: true
 		- `activeTenantGroups=astroshopGroup,databasesGroup astroshopGroup.topologyReplicas=650 databasesGroup.topologyReplicas=550`
 - ---
 - ### ARCH tests (6 pods 7000m, 240 partitions, same load)
-  collapsed:: true
 	- mawo-loadtest-13940 (4 threads, higher load, stable - possible baseline)
 	  collapsed:: true
 		- rtr m6a.2xlarge: ast700x50, dbs600x50
@@ -114,17 +113,29 @@ collapsed:: true
 	- mawo-loadtest-14366 (RTI+rum, 2 consumer concurrency, not able to hadle it!)
 	  collapsed:: true
 		- rti+rum default config
-	- mawo-loadtest-14370 (RTR, baseline load - half of arch tests 6 pods)
+	- **mawo-loadtest-14370 (RTR, baseline load - half of arch tests 6 pods)**
 		- rtr m6i.2xlarge: ast365x50, dbs300x50
 		- `activeTenantGroups=astroshopGroup,databasesGroup astroshopGroup.topologyReplicas=365 databasesGroup.topologyReplicas=300`
+		- Parent 8.28M, Child 8.27M, Rti 3.02M
 	- mawo-loadtest-14371 (RTR, baseline load, two stream threads, not able to handle it either!)
 	  collapsed:: true
 		- rtr m6i.2xlarge: ast365x50, dbs300x50
 		- `activeTenantGroups=astroshopGroup,databasesGroup astroshopGroup.topologyReplicas=365 databasesGroup.topologyReplicas=300`
-	- ~~mawo-loadtest-14829 (RTR, baseline load - 3-indexer, which is 1 pod, died hopelessly)~~
+	- ~~mawo-loadtest-14829 (RTR, baseline load - 3-indexer ... which is 1 pod, died hopelessly)~~
 	- mawo-loadtest-14845 (RTR, baseline - 9 indexer, not able to handle it anymore)
+	  collapsed:: true
 		- rtr: ast365x50, dbs300x50
 		- Parent 7.05M, Child 7.04M, Rti 3.03M, ~1M **dropped** child/parent spans
-	- mawo-loadtest-14861 (RTR, baseline, 9idx, RTR metric off, FF reset branch)
+	- mawo-loadtest-14861 (RTR, baseline, 9idx, RTR edge metric off, FF reset branch)
+	  collapsed:: true
 		- rtr: ast365x50, dbs300x50
+		- no effect (even less througput)
+	- 14887 (baseline, 9idx, no SD on spans, better... but not full handled)
+	  collapsed:: true
+		- rtr: ast365x50, dbs300x50
+		- Parent 7.46M, Child 7.45M, Rti 3.03M
+- Load tests (3indexers=3pods, 9idx=6pods, updated kafka resources)
+	- 14986 (baseline-load, 3idx, 3pods, no SD on spans, after landing some optimizations, ITI disabled, going fine now somewhy)
+		- Parent 8.26M, Child 8.25M, Rti 2.56M
+	- 14993 (baseline, 3idx, 3pods, defaults)
 		-

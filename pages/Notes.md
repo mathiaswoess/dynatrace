@@ -5,18 +5,17 @@
 - Comet Factory
 - How is jmh doing Wille?
 - ZOS? :D
-- Update docs for attributes
-- Move kafka section up in dashboard
+- Move Kafka section up in dashboard
 - lib tagging commit mismatch - wille
 - Do load testing with cloud loadbalancer attributes
 -
+- 17 weeks today (09.Dec, May 15th birth)
 -
 - dry-run on prod1 as soon as rolled out
-- Update all outdated docs
+- Update all outdated docs ("Bitbucket" removal)
 - Local infra SD
 - Update CWS image with new names
 -
-- (on hold) Review k8s-node draft PR for CWS
 - Remove FF override for proc/host and metrics
 - Maybe there should be edges between lb and enis from DAQ
 -
@@ -26,13 +25,9 @@
 -
 - Failing grail queries (timeouts)
 - Tenant affinity (only for outbound customer metrics on generic queue)?
-- Permanent rtr+rti config (and scopes)
-- RTI idle run with more pods
 - maxPollRecords: 1000
-- Error logs ad
 - Early Adopters button js oncall
 - TSG: If link missing - check frontend.id on server span or user event
-- Watch AI Connect and Research talk
 -
 - Document exact linking rules (like on debug dashboard)
 -
@@ -45,6 +40,8 @@
 - Provide OTel CWS pattern example
 - Use real oauth secret in nito
 - Keep in mind: CPU request 4000m needed?
+- Cluster presets *(only useful on production/dre63214)*: [prod-early-adopter](/ui/apps/dynatrace.dashboards/dashboard/38018627-6b76-45a9-b8ae-e1eff0402316#from=$dt_timeframe_from&to=$dt_timeframe_to&vfilter_K8_Cluster=dtp-prod19-grail) · [prod-adopter](/ui/apps/dynatrace.dashboards/dashboard/38018627-6b76-45a9-b8ae-e1eff0402316#from=$dt_timeframe_from&to=$dt_timeframe_to&vfilter_K8_Cluster=dtp-prod103-grail%2Cdtp-prod106-grail%2Cdtp-prod109-grail%2Cdtp-prod12-grail%2Cdtp-prod13-grail%2Cdtp-prod14-grail%2Cdtp-prod15-grail%2Cdtp-prod16-grail%2Cdtp-prod202-grail%2Cdtp-prod4-grail%2Cdtp-prod8-grail) · [prod-general-availability](/ui/apps/dynatrace.dashboards/dashboard/38018627-6b76-45a9-b8ae-e1eff0402316#from=$dt_timeframe_from&to=$dt_timeframe_to&vfilter_K8_Cluster=dtp-prod2-grail%2Cdtp-prod5-grail%2Cdtp-prod6-grail%2Cdtp-prod10-grail%2Cdtp-prod17-grail%2Cdtp-prod102-grail%2Cdtp-prod101-grail%2Cdtp-prod104-grail%2Cdtp-prod3-grail%2Cdtp-prod7-grail%2Cdtp-prod9-grail%2Cdtp-prod11-grail%2Cdtp-prod18-grail%2Cdtp-prod20-grail%2Cdtp-prod21-grail%2Cdtp-prod22-grail%2Cdtp-prod105-grail%2Cdtp-prod107-grail%2Cdtp-prod201-grail) · [all clusters](/ui/apps/dynatrace.dashboards/dashboard/38018627-6b76-45a9-b8ae-e1eff0402316#from=$dt_timeframe_from&to=$dt_timeframe_to&vfilter_K8_Cluster=3420b2ac-f1cf-4b24-b62d-61ba1ba8ed05*)
+-
 -
 - Co-Created-With: IntelliJ IDEA 2026.2.3 norely@jetbrains.com
 -
