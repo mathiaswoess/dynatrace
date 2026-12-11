@@ -1,9 +1,0 @@
-- service name useless in figures imo
-- consider thresholds
-- same id? ![image.png](../assets/image_1796166719870_0.png)
-- own metrics instead of span scan?
-- any FFs?
-- dashboard links in juno
--
-- drilldown : use full width, layouting on botom
-- duplicate client/server errors, missing captions

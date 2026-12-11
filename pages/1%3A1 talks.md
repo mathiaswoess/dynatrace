@@ -36,5 +36,15 @@
 	- About HQ and after-work food
 	- Is Wille still stream lead, should we sync? -> next week.
 - **25.11.2026**
--
+	- Sound problems
+	- SucessFactors
+		- Goals are important for company, not Rene
+		- AI goal: what is my approach for AI, when do i use when not, 3-4 sentences
+		- Reminder once a month to update goals
+		- Check in Nr. one
+			- "Thx for CI work and customer focus"
+			- What one thing better (opportunities)
+			- Write that already oncall and already integrated and effective
+		- Check-in two should reflect on Nr. one (opportunities realized)
+	-
 -
