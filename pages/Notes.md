@@ -1,17 +1,12 @@
 ## Todo:
-- Check runbooks and TSG
-- Measure 2nd gen cluster effect
-- Knowlege sharing? SLO observability?
-- Comet Factory
+- Meters cache optimization
+- Add smartscape.service dim to dashboards
+- Concierge, Comet Factory
+-
 - How is jmh doing Wille?
-- ZOS? :D
-- Move Kafka section up in dashboard
 - lib tagging commit mismatch - wille
 - Do load testing with cloud loadbalancer attributes
 -
-- 17 weeks today (09.Dec, May 15th birth)
--
-- dry-run on prod1 as soon as rolled out
 - Update all outdated docs ("Bitbucket" removal)
 - Local infra SD
 - Update CWS image with new names
@@ -27,6 +22,7 @@
 - Tenant affinity (only for outbound customer metrics on generic queue)?
 - maxPollRecords: 1000
 - Early Adopters button js oncall
+- CWS: Rename serverPort to port
 - TSG: If link missing - check frontend.id on server span or user event
 -
 - Document exact linking rules (like on debug dashboard)

@@ -1,10 +1,12 @@
-- Refactor parseNode to be more generic / with subclasses
-- Pre-compute synth ID in spec
-- or... ResolvedNode with only jitter/error rng
-- Make host/process a boolean on database
-- Remove unused constant
-- Rename serverPort to port
-- Monster class
-- Screenshot of topology
-- Connections to eni
-- Wrong edge
+- 2. Lock contention in the deserializer pool (RTR: 417 of 1569 deserialization samples, about 4.5% of the stream threads; RTI: about 100). BlockingPool.borrow and BorrowedResource.close show up with LockSupport.unpark. All consumer threads share one locked pool (nobex.pool.useBlocking: true, capacity 50), but each thread only ever holds one deserializer at a time.
+	- Fix: a per-thread deserializer, the way NxRTRSpanRecordSerde already keeps its own per-thread references, or simply useBlocking: false.
+	- Caveat: what the non-blocking pool does when it runs empty is a NobeX detail I haven't verified. This profile also predates the Dec 11 RTR switch, though RTRStreamSource still uses this deserializer.
+-
+- ADR:
+	- Trace/span forwarding step in correlationengine
+	- We need span kinds already but still service call data strutcuter
+	- start/end
+	- Service call with single node
+-
+- Deployed: ppx-service image 354.60.0 (604772083740.dkr.ecr.us-east-1.amazonaws.com/platform/ppx-service), taken from the Smartscape container node of the run's ppx-service pod.
+- First version with the fix: v355.32.0 (2026-12-14). It's the earliest tag that contains d2b765ed8, and no 354.x tag has it, so a 354 version will never get it.

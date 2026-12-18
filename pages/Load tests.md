@@ -138,4 +138,8 @@ collapsed:: true
 	- 14986 (baseline-load, 3idx, 3pods, no SD on spans, after landing some optimizations, ITI disabled, going fine now somewhy)
 		- Parent 8.26M, Child 8.25M, Rti 2.56M
 	- 14993 (baseline, 3idx, 3pods, defaults)
-		-
+		- Handled, but hardly (high lag)
+	- sekl-15135 (baseline, new consumer, 3idx, 3pods, defaults, some optimizations)
+		- Somehow very bad - need to investigate
+	- 15170
+-

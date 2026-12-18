@@ -1,0 +1,3 @@
+- custom entry always internal
+- A[server -> internal [internal -> client]] -> [B]
+- Ngnix: single server span that is server/client (same as custom server with 1 node)
