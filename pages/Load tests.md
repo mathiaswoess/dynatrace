@@ -141,5 +141,8 @@ collapsed:: true
 		- Handled, but hardly (high lag)
 	- sekl-15135 (baseline, new consumer, 3idx, 3pods, defaults, some optimizations)
 		- Somehow very bad - need to investigate
-	- 15170
+	- **sekl-loadtest-15244 (baseline, new consumer, 3idx, 3pods, defaults, non-blocking, fully handled and new baseline!)**
+		- Could handle it again fully! (possibly due to nobex non-blocking change)
+		- Parent 8.27M, Child 8.26M, Joined 8.25M, Rti 3.03M
+		-
 -

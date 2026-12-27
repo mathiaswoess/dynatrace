@@ -1,13 +1,21 @@
 ## Todo:
+- Do you have a sync chrome profile for work?
+- Tuson Itay draft PR
 - Meters cache optimization
+- Do not deserialize attributes before join store (keep everything as a blob and only append the tenant from the header)
 - Add smartscape.service dim to dashboards
 - Concierge, Comet Factory
--
-- How is jmh doing Wille?
-- lib tagging commit mismatch - wille
+- Set up automatic OneDrive backup
+- Check OneAgent marker load increase on dre
+- EC2 instance with autonomous benchmarking setup and direct tenant ingest
+- Experiment with the mimimigrail setup
+- Create ccode mermaid plugin project
 - Do load testing with cloud loadbalancer attributes
 -
-- Update all outdated docs ("Bitbucket" removal)
+- How is jmh doing? (Wille?)
+- lib tagging commit mismatch - wille
+- Publish test builds to artifactory and load test these versions
+-
 - Local infra SD
 - Update CWS image with new names
 -
@@ -23,10 +31,8 @@
 - maxPollRecords: 1000
 - Early Adopters button js oncall
 - CWS: Rename serverPort to port
-- TSG: If link missing - check frontend.id on server span or user event
 -
 - Document exact linking rules (like on debug dashboard)
--
 - Extend local-infra with new profile to self-monitor it without cluster
 -
 - Update cws config scopes regularly via Job?

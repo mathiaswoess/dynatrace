@@ -1,8 +1,8 @@
 - Successfully deliver all expected features for the topology-engine at the targeted release sprint.
 - Enable the topology engine in all prod clusters without major interruptions or impact.
-- Draft refine and submit x achitecture decision records, shaping the architecture and design of the topology engine in a major way.
+- Draft, refine and submit x architecture decision records, shaping the architecture and design of the topology engine in a major way.
 - Establish and follow agentic best practices to effectively complete the work of an entire team with only 3 team members, meeting all deadlines and goals in a 5x fashion.
-- Set up a NITO load testing framework using clusterworkloadsimulator to simulate high real-world traffic. Use it to benchmark and profile the topology engine and ensure the smooth rollout with optimal tuning parameters it had. This was vital to ensure an issue-less rollout to production.
+- Set up a NITO load testing framework using clusterworkloadsimulator to simulate high real-world traffic. Use it to benchmark and profile the topology engine and ensure the smooth rollout with the optimal tuning parameters it had. This was vital to ensure an issue-less rollout to production.
 - Coordinate with SRE about resource increases and requirements to enable the topology engine everywhere
 - Perform backporting and hotfixing of urgent fixes and improvements into all rollout stages without any interruptions or rollbacks.
 - Optimize the topology-engine for best performance, minimal memory overhead and lean resource usage.
@@ -38,6 +38,8 @@
 - Product-owner activities (writing epics for VIs, splitting epics into stories,...)
 - Major progress on cloud load balancers (VI planning, topology-engine approach, CWS support, mock data for UI team), resolving adoption blocker from 2nd gen to 3rd gen for many customers (hairball effect).
 - Build support for dynamic attribute extraction and forwarding (from ppx to topology engine) based on enabled feature flags.
-- Provide rich mock data of load balancers (including Smartscape entities, spans with the signals that they went through a load balancer, metrics (usually provided by the DAC) and periodic DAVIS problems) on `fxz0998d` to unblock the UI teams and allow effective parallel development until the topology engine can fully link/support these entities. This way, when the links are created, the Service Map will show the full information at once, speeding up feature delivery speed.
+- Provide rich mock data of load balancers (including Smartscape entities, spans with the signals that they went through a load balancer, metrics (usually provided by the DAC) and periodic DAVIS problems on `fxz0998d` to unblock the UI teams and allow effective parallel development until the topology engine can fully link/support these entities. This way, when the links are created, the Service Map will show the full information at once, speeding up feature delivery speed.
 - Perform OnCall duty for the teams of Observability Intelligence and Services/Traces backend. Quickly respond to an incident providing status updates about a current slo-service CI in the slack channel and keeping everyone in the loop. Finally help mitigate the issue (during black friday week) by suggesting actionable steps.
 - Change the topology-engine' join store representation format to key-value objects to be able to carry the attributes necessary for cloud load balancer support. Land some important performance optimizations after to counter the performance impact.
+- Create ADR for the biggest architecture change in topology-engine in a long time (cloud load balancer linking support and extra attributes in RTR consumer).
+- Create ADR and implementation in 2nd gen cluster code to bridge the last remaining gap between SDv1 OneAgent spans that held us back from going topology-engine-only for all customers.
