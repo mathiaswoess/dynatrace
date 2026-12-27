@@ -47,4 +47,12 @@
 			- Write that already oncall and already integrated and effective
 		- Check-in two should reflect on Nr. one (opportunities realized)
 	-
--
+- **23.12.2026**
+	- Christmas plans?
+	- Innovation days:
+		- Taking part?
+		- Should at least go to the initial opening meeting.
+		- Will be done more often now. About one day a month maybe.
+	- What are traditions for Christmas, what food do you cook.
+	- Vacation? Just book it in case you decide to take days off last minute.
+	- Stopped early.
